@@ -19,5 +19,4 @@
 | NBroadleaf.suit   |                     |                      | Sessile oak (SOK)                                    |
 | Tree.suit         |                     |                      | Multifunctional mixed (avg. of SS, SP, BE, SOK, SBI) |
 |                   |                     |                      | Birch (SBI, Native woodland)                         |
-***
 | Note:             | LAD and NUTS3 based | Raster images        | Raster images                                        |

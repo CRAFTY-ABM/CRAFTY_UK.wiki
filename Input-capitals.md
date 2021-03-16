@@ -1,4 +1,4 @@
- 14 (+1) capitals
+ 14 capitals
 
 
 | CRAFTY capitals   | Capitals (Magnus)   | Suitabilities (Rob)  | Woodland capitals (Vanessa)                          |
